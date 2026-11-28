@@ -5,6 +5,9 @@ from Quantum Research Center:
 https://github.com/Quantum-Research-Center/quantumresearchcenter
 Licensed under Apache License 2.0 (see ../LICENSE).
 The web edition modifies the layout and styles for the asteroid research book.
+assets/research-map.js adapts the reference map/map.js interaction and layout
+code for asteroid topics, local chapter links, accessible controls, and label
+collision handling.
 
 Cormorant Garamond is distributed under the SIL Open Font License; see
 assets/Cormorant-OFL.txt.

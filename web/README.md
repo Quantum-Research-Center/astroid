@@ -5,6 +5,8 @@ https://quantum-research-center.github.io/astroid/ (available after the first su
 
 The web edition is generated from `../Asteroid Research Encyclopedia.tex`. Do not edit generated chapter HTML. The manuscript and its existing PDF are left unchanged.
 
+The Research Projects subpage is maintained in [`research-projects/`](research-projects/README.md) and generated at `research-projects/index.html`. It is linked from the landing page and the shared sidebar.
+
 The landing page includes a linked chapter graph with six collapsible topic branches. Every manuscript chapter appears once in the graph, including chapters with identical titles. The graph is generated with the book, uses relative chapter links, and remains navigable without JavaScript. New chapters with unclassified titles appear under Applications and open questions until assigned a theme in `chapter_map()`.
 
 ## Build and preview
