@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.5.20)  27 NOV 2026 17:39
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.5.20)  28 NOV 2026 10:31
 entering extended mode
  \write18 enabled.
  file:line:error style messages enabled.
@@ -670,14 +670,14 @@ File: tikzlibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 File: pgflibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )))
 
-/home/quantum/Documents/Research/astroid/Asteroid Research Encyclopedia.tex:28: LaTeX Error: Option clash for package hyperref.
+/home/quantum/Documents/Research/astroid/Asteroid Research Encyclopedia.tex:31: LaTeX Error: Option clash for package hyperref.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.28 \usepackage
-                {proofgraph}
+l.31 
+     
 The package hyperref has already been loaded with options:
   []
 There has now been an attempt to load it with options
@@ -687,27 +687,807 @@ Adding the global options:
 to your \documentclass declaration may fix this.
 Try typing  <return>  to proceed.
 
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlayer-scrpage.sty
+Package: scrlayer-scrpage 2025/12/01 v3.49 KOMA-Script package (end user interface for scrlayer)
+ (/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlayer.sty
+Package: scrlayer 2025/12/01 v3.49 KOMA-Script package (defining layers and page styles)
+Package scrlayer Info: patching LaTeX kernel macro \pagestyle on input line 2179.
+)
+Package scrlayer-scrpage Info: Makeing stand-alone element `pagehead' from
+(scrlayer-scrpage)             alias to `pageheadfoot' on input line 1106.
+) (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count347
+\Gm@cntv=\count348
+\c@Gm@tempcnt=\count349
+\Gm@bindingoffset=\dimen305
+\Gm@wd@mp=\dimen306
+\Gm@odd@mp=\dimen307
+\Gm@even@mp=\dimen308
+\Gm@layoutwidth=\dimen309
+\Gm@layoutheight=\dimen310
+\Gm@layouthoffset=\dimen311
+\Gm@layoutvoffset=\dimen312
+\Gm@dimlist=\toks45
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip73
+\LTright=\skip74
+\LTpre=\skip75
+\LTpost=\skip76
+\LTchunksize=\count350
+\LTcapwidth=\dimen313
+\LT@head=\box72
+\LT@firsthead=\box73
+\LT@foot=\box74
+\LT@lastfoot=\box75
+\LT@gbox=\box76
+\LT@cols=\count351
+\LT@rows=\count352
+\c@LT@tables=\count353
+\c@LT@chunks=\count354
+\LT@p@ftn=\toks46
+)
+Class scrbook Info: longtable captions redefined on input line 62.
+LaTeX Font Info:    Trying to load font information for T1+LibertinusSerif-TLF on input line 67.
+ (/usr/share/texlive/texmf-dist/tex/latex/libertinus-type1/T1LibertinusSerif-TLF.fd
+File: T1LibertinusSerif-TLF.fd 2024/09/22 (autoinst) Font definitions for T1/LibertinusSerif-TLF.
+)
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
+(Font)              scaled to size 12.0pt on input line 67.
+ (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count355
+) (./Asteroid Research Encyclopedia.aux
 
-! LaTeX Error: File `proofgraph.sty' not found.
+LaTeX Warning: Label `thomas2023' multiply defined.
 
-Type X to quit or <RETURN> to proceed,
-or enter new name. (Default extension: sty)
 
-Enter file name: 
-/home/quantum/Documents/Research/astroid/Asteroid Research Encyclopedia.tex:29: Emergency stop.
-<read *> 
-         
-l.29 \definecolor
-                 {ChapterColor}{HTML}{1F4E79}^^M
-*** (cannot \read from terminal in nonstop modes)
+LaTeX Warning: Label `eggl2020' multiply defined.
 
- 
-Here is how much of TeX's memory you used:
- 36371 strings out of 467533
- 853203 string characters out of 5422138
- 1571614 words of memory out of 5000000
- 64776 multiletter control sequences out of 15000+600000
- 628783 words of font info for 42 fonts, out of 8000000 for 9000
- 1141 hyphenation exceptions out of 8191
- 108i,1n,107p,11276b,341s stack positions out of 10000i,1000n,20000p,200000b,200000s
-/home/quantum/Documents/Research/astroid/Asteroid Research Encyclopedia.tex:29:  ==> Fatal error occurred, no output PDF file produced!
+
+LaTeX Warning: Label `horizons' multiply defined.
+
+
+LaTeX Warning: Label `sentry' multiply defined.
+
+
+LaTeX Warning: Label `carry2024' multiply defined.
+
+
+LaTeX Warning: Label `humes2026' multiply defined.
+
+
+LaTeX Warning: Label `damit' multiply defined.
+
+
+LaTeX Warning: Label `mccoy2025' multiply defined.
+
+
+LaTeX Warning: Label `kaasalainen2001a' multiply defined.
+
+
+LaTeX Warning: Label `kaasalainen2001b' multiply defined.
+
+
+LaTeX Warning: Label `viikinkoski2015adam' multiply defined.
+
+
+LaTeX Warning: Label `durech2010damit' multiply defined.
+
+
+LaTeX Warning: Label `sanchez2012phasereddening' multiply defined.
+
+
+LaTeX Warning: Label `durech2010damit' multiply defined.
+
+
+LaTeX Warning: Label `dellagiustina2020bennu' multiply defined.
+
+
+LaTeX Warning: Label `sanchez2012phasereddening' multiply defined.
+
+
+LaTeX Warning: Label `lauretta2024bennu' multiply defined.
+
+
+LaTeX Warning: Label `marsset2024massalia' multiply defined.
+
+
+LaTeX Warning: Label `mahlke2022taxonomy' multiply defined.
+
+
+LaTeX Warning: Label `delbo2026supervised' multiply defined.
+
+
+LaTeX Warning: Label `chap:impacts_planetary_defence' multiply defined.
+
+)
+\openout1 = `"Asteroid Research Encyclopedia.aux"'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+Package scrbase Info: activating english \partname on input line 67.
+Package scrbase Info: activating english \chaptername on input line 67.
+Package scrbase Info: activating english \appendixname on input line 67.
+Package scrbase Info: activating english \figurename on input line 67.
+Package scrbase Info: activating english \tablename on input line 67.
+Package scrbase Info: activating english \contentsname on input line 67.
+Package scrbase Info: activating english \listfigurename on input line 67.
+Package scrbase Info: activating english \listtablename on input line 67.
+Package scrbase Info: activating english \bibname on input line 67.
+Package scrbase Info: activating english \indexname on input line 67.
+\c@mv@tabular=\count356
+\c@mv@boldtabular=\count357
+LaTeX Info: Redefining \microtypecontext on input line 67.
+Package microtype Info: Applying patch `item' on input line 67.
+Package microtype Info: Applying patch `toc' on input line 67.
+Package microtype Info: Applying patch `eqnum' on input line 67.
+Package microtype Info: Applying patch `footnote' on input line 67.
+Package microtype Info: Applying patch `verbatim' on input line 67.
+LaTeX Info: Redefining \microtypesetup on input line 67.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+Package microtype Info: Patching command `\showhyphens'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `LibertinusSerif-TLF' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+Package hyperref Info: Link coloring OFF on input line 67.
+ (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count358
+\scratchdimen=\dimen314
+\scratchbox=\box77
+\nofMPsegments=\count359
+\nofMParguments=\count360
+\everyMPshowfont=\toks47
+\MPscratchCnt=\count361
+\MPscratchDim=\dimen315
+\MPnumerator=\count362
+\makeMPintoPDFobject=\count363
+\everyMPtoPDFconversion=\toks48
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+Package pgfplots notification 'compat/show suggested version=true': document has been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: twoside 
+* h-part:(L,W,R)=(72.26999pt, 452.9679pt, 72.26999pt)
+* v-part:(T,H,B)=(72.26999pt, 700.50687pt, 72.26999pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=452.9679pt
+* \textheight=700.50687pt
+* \oddsidemargin=0.0pt
+* \evensidemargin=0.0pt
+* \topmargin=-39.875pt
+* \headheight=18.125pt
+* \headsep=21.75pt
+* \topskip=12.0pt
+* \footskip=50.75pt
+* \marginparwidth=74.68849pt
+* \marginparsep=12.8401pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
+(Font)              scaled to size 17.28pt on input line 105.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/b/n' will be
+(Font)              scaled to size 17.28pt on input line 105.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
+(Font)              scaled to size 14.4pt on input line 106.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/it' will be
+(Font)              scaled to size 14.4pt on input line 106.
+[1
+
+
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_sfissr.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_sncvby.enc}] [2
+
+
+]
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
+(Font)              scaled to size 24.88pt on input line 114.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/b/n' will be
+(Font)              scaled to size 24.88pt on input line 114.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/it' will be
+(Font)              scaled to size 17.28pt on input line 114.
+ (/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
+)
+pdfTeX warning (ext4): destination with the same identifier (name{page.i}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.114 \cleardoublepage
+                       [1
+
+
+{/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_75t36g.enc}]
+pdfTeX warning (ext4): destination with the same identifier (name{page.ii}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.114 \cleardoublepage
+                       [2
+
+
+]
+LaTeX Font Info:    Trying to load font information for T1+LibertinusSans-TLF on input line 116.
+ (/usr/share/texlive/texmf-dist/tex/latex/libertinus-type1/T1LibertinusSans-TLF.fd
+File: T1LibertinusSans-TLF.fd 2024/09/22 (autoinst) Font definitions for T1/LibertinusSans-TLF.
+)
+LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/m/n' will be
+(Font)              scaled to size 12.0pt on input line 116.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `LibertinusSans-TLF' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/b/n' will be
+(Font)              scaled to size 12.0pt on input line 116.
+LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/b/n' will be
+(Font)              scaled to size 24.88pt on input line 116.
+Package tocbasic Info: character protrusion at toc deactivated on input line 116.
+ (./Asteroid Research Encyclopedia.toc
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/b/n' will be
+(Font)              scaled to size 12.0pt on input line 2.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
+(Font)              scaled to size 10.95pt on input line 44.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/sc' will be
+(Font)              scaled to size 10.95pt on input line 44.
+ [3
+
+
+] [4{/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_cb34qf.enc}] [5] [6] [7] [8] [9] [10] [11] [12] [13])
+\tf@toc=\write4
+\openout4 = `"Asteroid Research Encyclopedia.toc"'.
+
+ [14]
+Underfull \hbox (badness 10000) in paragraph at lines 126--127
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) Central re-search
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 133--134
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) Central re-search
+ []
+
+
+Underfull \hbox (badness 1226) in paragraph at lines 139--139
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 2. Math-e-mat-i-cal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 139--140
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) What con-cepts are
+ []
+
+
+Underfull \hbox (badness 1067) in paragraph at lines 141--141
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 3. How as-ter-oid
+ []
+
+
+Underfull \hbox (badness 4341) in paragraph at lines 141--141
+\T1/LibertinusSerif-TLF/b/n/12 (+20) knowl-edge is es-
+ []
+
+
+Underfull \hbox (badness 2443) in paragraph at lines 145--146
+\T1/LibertinusSerif-TLF/m/n/12 (+20) cat-a-logue dif-fer from
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 149--149
+\T1/LibertinusSerif-TLF/b/n/12 (+20) or-bit de-ter-mi-na-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 149--149
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) Image cal-i-bra-tion; cen-troid-ing and
+ []
+
+
+Underfull \hbox (badness 2903) in paragraph at lines 149--149
+\T1/LibertinusSerif-TLF/m/n/12 (+20) de-tec-tions; or-bit fit-ting; co-vari-ance;
+ []
+
+
+Underfull \hbox (badness 2617) in paragraph at lines 153--153
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 9. Spec-troscopy,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 153--153
+\T1/LibertinusSerif-TLF/b/n/12 (+20) colours and po-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 153--153
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) Reflectance cal-i-bra-tion; band-passes;
+ []
+
+
+Underfull \hbox (badness 5388) in paragraph at lines 153--154
+\T1/LibertinusSerif-TLF/m/n/12 (+20) tion is con-tained in
+ []
+
+
+Underfull \hbox (badness 2653) in paragraph at lines 155--156
+\T1/LibertinusSerif-TLF/m/n/12 (+20) gu-i-ties in un-re-solved
+ []
+
+
+Underfull \hbox (badness 1320) in paragraph at lines 157--157
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 11. Size, albedo,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 157--158
+\T1/LibertinusSerif-TLF/m/n/12 (+20) prop-er-ties mea-sured,
+ []
+
+
+Underfull \hbox (badness 5119) in paragraph at lines 157--158
+\T1/LibertinusSerif-TLF/m/n/12 (+20) and which es-ti-mates
+ []
+
+
+Underfull \hbox (badness 1178) in paragraph at lines 159--159
+\T1/LibertinusSerif-TLF/b/n/12 (+20) shape re-con-struc-
+ []
+
+
+Underfull \hbox (badness 1019) in paragraph at lines 159--160
+\T1/LibertinusSerif-TLF/m/n/12 (+20) and spin are re-cov-er-
+ []
+
+
+Underfull \hbox (badness 7613) in paragraph at lines 161--161
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) Scattering laws; op-po-si-tion ef-fects;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 161--162
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) How do sur-face
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 161--162
+\T1/LibertinusSerif-TLF/m/n/12 (+20) pro-cesses change
+ []
+
+
+Underfull \hbox (badness 2726) in paragraph at lines 161--162
+\T1/LibertinusSerif-TLF/m/n/12 (+20) ob-serv-able bright-ness
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 163--163
+\T1/LibertinusSerif-TLF/m/n/12 (+20) phase cor-rec-tions; sta-tis-ti-cal tests;
+ []
+
+
+Underfull \hbox (badness 2662) in paragraph at lines 163--163
+\T1/LibertinusSerif-TLF/m/n/12 (+20) injection--recovery; false dis-cov-er-ies;
+ []
+
+
+Underfull \hbox (badness 1077) in paragraph at lines 163--164
+\T1/LibertinusSerif-TLF/m/n/12 (+20) i-ble ev-i-dence for sur-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 165--165
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 15. Tax-on-omy,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 165--165
+\T1/LibertinusSerif-TLF/b/n/12 (+20) min-er-al-ogy and
+ []
+
+
+Underfull \hbox (badness 4217) in paragraph at lines 165--166
+\T1/LibertinusSerif-TLF/m/n/12 (+20) tra iden-tify com-po-si-
+ []
+
+
+Underfull \hbox (badness 1701) in paragraph at lines 165--166
+\T1/LibertinusSerif-TLF/m/n/12 (+20) tion and parent-body
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--167
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 16. Ther-mal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--167
+\T1/LibertinusSerif-TLF/b/n/12 (+20) emis-sion and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--167
+\T1/LibertinusSerif-TLF/b/n/12 (+20) ther-mo-phys-i-cal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--168
+\T1/LibertinusSerif-TLF/m/n/12 (+20) sure-ments es-tab-lish
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--172
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) How do col-li-sions
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--172
+\T1/LibertinusSerif-TLF/m/n/12 (+20) gen-er-ate the struc-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 173--174
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) Which me-chan-i-cal
+ []
+
+
+Underfull \hbox (badness 1762) in paragraph at lines 175--175
+\T1/LibertinusSerif-TLF/b/n/12 (+20) tact bi-na-ries and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 177--177
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 21. Nu-mer-i-cal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 177--177
+\T1/LibertinusSerif-TLF/b/n/12 (+20) meth-ods and
+ []
+
+
+Underfull \hbox (badness 5563) in paragraph at lines 177--177
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) Integrators; Monte Carlo sam-pling;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 177--177
+\T1/LibertinusSerif-TLF/m/n/12 (+20) meshes; ther-mal solvers; discrete-
+ []
+
+
+Underfull \hbox (badness 1983) in paragraph at lines 177--178
+\T1/LibertinusSerif-TLF/m/n/12 (+20) mer-i-cal re-sult is re-li-
+ []
+
+
+Underfull \hbox (badness 7291) in paragraph at lines 179--179
+\T1/LibertinusSerif-TLF/b/n/12 (+20) fer-ence and ma-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 179--180
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) How should un-cer-
+ []
+
+
+Underfull \hbox (badness 3148) in paragraph at lines 179--180
+\T1/LibertinusSerif-TLF/m/n/12 (+20) tainty and pre-dic-tive
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 179--180
+\T1/LibertinusSerif-TLF/m/n/12 (+20) per-for-mance be as-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--181
+\T1/LibertinusSerif-TLF/b/n/12 (+20) com-pu-ta-tional
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--181
+\T1/LibertinusSerif-TLF/m/n/12 (+20) syn-thetic ob-ser-va-tions; bench-mark
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--181
+\T1/LibertinusSerif-TLF/m/n/12 (+20) datasets; note-books; in-de-pen-dent
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--183
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 24. Space-craft
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--183
+\T1/LibertinusSerif-TLF/b/n/12 (+20) ex-plo-ration and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--183
+\T1/LibertinusSerif-TLF/b/n/12 (+20) its chang-ing
+ []
+
+
+Underfull \hbox (badness 1092) in paragraph at lines 183--184
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) Which dis-cov-er-ies re-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 185--185
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 25. Re-turned
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 185--185
+\T1/LibertinusSerif-TLF/b/n/12 (+20) sam-ples and
+ []
+
+
+Underfull \hbox (badness 1577) in paragraph at lines 187--187
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) Ceres and Vesta; Eros and Itokawa;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 187--188
+[]|\T1/LibertinusSerif-TLF/m/n/12 (+20) Why do ap-par-ently
+ []
+
+
+Underfull \hbox (badness 1048) in paragraph at lines 193--193
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 29. Ac-tive as-ter-
+ []
+
+
+Underfull \hbox (badness 2680) in paragraph at lines 193--193
+\T1/LibertinusSerif-TLF/b/n/12 (+20) oids and con-nec-
+ []
+
+
+Underfull \hbox (badness 3884) in paragraph at lines 193--193
+\T1/LibertinusSerif-TLF/m/n/12 (+20) shed-ding; dust dy-nam-ics; asteroid--
+ []
+
+
+Underfull \hbox (badness 3735) in paragraph at lines 195--195
+[]|\T1/LibertinusSerif-TLF/b/n/12 (+20) 30. Open prob-
+ []
+
+/home/quantum/Documents/Research/astroid/Asteroid Research Encyclopedia.tex:197: ignored error: Infinite glue shrinkage found in box being split [15
+
+
+]
+/home/quantum/Documents/Research/astroid/Asteroid Research Encyclopedia.tex:197: ignored error: Infinite glue shrinkage found in box being split [16] [17] [18
+
+
+]
+chapter 1.
+LaTeX Font Info:    Font shape `T1/LibertinusSans-TLF/b/n' will be
+(Font)              scaled to size 17.28pt on input line 236.
+[1
+
+
+{/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_mfadfl.enc}] [2]
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
+(Font)              scaled to size 8.0pt on input line 325.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
+(Font)              scaled to size 6.0pt on input line 325.
+ [3] [4] [5] [6] [7] [8
+
+
+]
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/it' will be
+(Font)              scaled to size 12.0pt on input line 582.
+LaTeX Font Info:    Trying to load font information for T1+LibertinusMono-TLF on input line 591.
+ (/usr/share/texlive/texmf-dist/tex/latex/libertinus-type1/T1LibertinusMono-TLF.fd
+File: T1LibertinusMono-TLF.fd 2025/01/11 (autoinst) Font definitions for T1/LibertinusMono-TLF.
+)
+LaTeX Font Info:    Font shape `T1/LibertinusMono-TLF/m/n' will be
+(Font)              scaled to size 10.20007pt on input line 591.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `LibertinusMono-TLF' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+Package microtype Info: Character `guilsinglleft ' is missing
+(microtype)             in font `T1/LibertinusMono-TLF/m/n/12'.
+(microtype)             Ignoring protrusion settings for this character.
+Package microtype Info: Character `guilsinglright ' is missing
+(microtype)             in font `T1/LibertinusMono-TLF/m/n/12'.
+(microtype)             Ignoring protrusion settings for this character.
+ [9{/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbn1_or3pzs.enc}]
+Underfull \hbox (badness 1466) in paragraph at lines 627--628
+[]\T1/LibertinusSerif-TLF/m/n/12 (+20) JPL So-lar Sys-tem Dy-nam-ics, ``Hori-zons Sys-tem,'' []$\T1/LibertinusMono-TLF/m/n/12 https : / / ssd . jpl . nasa . gov /
+ []
+
+[10]
+chapter 2.
+[11
+
+
+] [12]
+Overfull \hbox (5.40019pt too wide) in paragraph at lines 852--857
+[]\T1/LibertinusSerif-TLF/m/n/12 (-20) For our ex-am-ple at $\OT1/cmr/m/n/12 ^^A = 1\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 5[]$\T1/LibertinusSerif-TLF/m/n/12 (-20) , the one-way light time is ap-prox-i-mately $\OT1/cmr/m/n/12 749[]$\T1/LibertinusSerif-TLF/m/n/12 (-20) , or $\OT1/cmr/m/n/12 12\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 5[]$\T1/LibertinusSerif-TLF/m/n/12 (-20) .
+ []
+
+[13] [14] [15] [16
+
+
+]
+chapter 3.
+[17] [18] [19]
+Package pgfplots info on input line 1217: Using 'lua backend=false' for axis: xmode=log unsupported (yet).
+ [20] [21] [22] [23]
+/home/quantum/Documents/Research/astroid/Asteroid Research Encyclopedia.tex:1468: Undefined control sequence.
+l.1468 \mathrm{FDR} = \mathbb
+                             {E}\left[ \frac{V}{\max(R, 1)} \right].
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+[24] [25] [26] [27] [28] [29] [30
+
+
+] [31]
+Underfull \hbox (badness 10000) in paragraph at lines 1919--1923
+[]\T1/LibertinusSerif-TLF/m/n/12 (+20) NASA Plan-e-tary Data Sys-tem, \T1/LibertinusSerif-TLF/m/it/12 (+20) Data Stan-dards\T1/LibertinusSerif-TLF/m/n/12 (+20) , []$\T1/LibertinusMono-TLF/m/n/12 https : / / pds . nasa . gov /
+ []
+
+[32]
+chapter 4.
+[33
+
+
+]
+Overfull \hbox (0.80858pt too wide) in paragraph at lines 2005--2014
+\T1/LibertinusSerif-TLF/m/n/12 (-20) whether a com-mon ini-tial aluminium-26 abun-dance could rec-on-cile sev-eral me-te-orite chronome-
+ []
+
+
+Overfull \hbox (7.16676pt too wide) in paragraph at lines 2038--2041
+[]\T1/LibertinusSerif-TLF/m/n/12 (-20) Aluminium-26, now ex-tinct as an in-her-ited early So-lar Sys-tem in-ven-tory, de-cays to magnesium-
+ []
+
+[34] [35]
+Package pgfplots info on input line 2188: Using 'lua backend=false' for axis: xmode=log unsupported (yet).
+ [36] [37] [38] [39] [40]
+Package pgfplots info on input line 2499: Using 'lua backend=false' for axis: xmode=log unsupported (yet).
+Package pgfplots info on input line 2499: Using 'lua backend=false' for axis: ymode=log unsupported (yet).
+ [41] [42]
+Underfull \vbox (badness 3209) has occurred while \output is active []
+
+ [43]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [44] [45] [46] [47] [48
+
+
+]
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/it' will be
+(Font)              scaled to size 8.0pt on input line 2891.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/it' will be
+(Font)              scaled to size 6.0pt on input line 2891.
+ [49] [50]
+chapter 5.
+[51
+
+
+] [52]
+Underfull \hbox (badness 3058) in paragraph at lines 3128--3128
+[]|\T1/LibertinusSerif-TLF/m/n/10.95 (+20) Smaller semi-ma-jor axis, but reaches
+ []
+
+[53] [54]
+Package pgfplots info on input line 3192: Using 'lua backend=false' for axis: ymode=log unsupported (yet).
+ [55]
+Underfull \vbox (badness 3343) has occurred while \output is active []
+
+ [56] [57]
+Package pgfplots info on input line 3321: Using 'lua backend=false' for axis: ymode=log unsupported (yet).
+ [58] [59]
+/home/quantum/Documents/Research/astroid/Asteroid Research Encyclopedia.tex:3373: Undefined control sequence.
+<argument> \mathbb 
+                   {E}[k_4]
+l.3373 \frac{\mathbb{E}[k_4]}{\mathbb{E}[k_5]}
+                                               = R \frac{S_4}{S_5}.
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+/home/quantum/Documents/Research/astroid/Asteroid Research Encyclopedia.tex:3373: Undefined control sequence.
+<argument> \mathbb 
+                   {E}[k_5]
+l.3373 \frac{\mathbb{E}[k_4]}{\mathbb{E}[k_5]}
+                                               = R \frac{S_4}{S_5}.
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+[60] [61] [62]
+Underfull \hbox (badness 4518) in paragraph at lines 3457--3457
+[]|\T1/LibertinusSerif-TLF/m/n/10.95 (+20) An ob-ser-va-tion archive is not
+ []
+
+
+Underfull \hbox (badness 2521) in paragraph at lines 3457--3457
+\T1/LibertinusSerif-TLF/m/n/10.95 (+20) a com-plete log of sur-vey non-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3459--3459
+[]|\T1/LibertinusSerif-TLF/m/n/10.95 (+20) NEOWISE derived-
+ []
+
+
+Underfull \hbox (badness 2495) in paragraph at lines 3460--3460
+[]|\T1/LibertinusSerif-TLF/m/n/10.95 (+20) Reflectance in-for-ma-tion for a
+ []
+
+[63] [64] [65] [66
+
+
+]
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/it' will be
+(Font)              scaled to size 10.95pt on input line 3498.
+
+Underfull \hbox (badness 5862) in paragraph at lines 3498--3499
+[]\T1/LibertinusSerif-TLF/m/n/10.95 (+20) Milani, A., Cellino, A., Kneºe-vi¢, Z., No-vakovi¢, B., Spoto, F., and Paolic-chi, P.
+ []
+
+LaTeX Font Info:    Font shape `T1/LibertinusMono-TLF/m/n' will be
+(Font)              scaled to size 9.30756pt on input line 3501.
+Package microtype Info: Character `guilsinglleft ' is missing
+(microtype)             in font `T1/LibertinusMono-TLF/m/n/10.95'.
+(microtyp

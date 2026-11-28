@@ -1,0 +1,10 @@
+Asteroid Research web edition
+
+The light/dark design tokens and visual treatment in assets/book.css are adapted
+from Quantum Research Center:
+https://github.com/Quantum-Research-Center/quantumresearchcenter
+Licensed under Apache License 2.0 (see ../LICENSE).
+The web edition modifies the layout and styles for the asteroid research book.
+
+Cormorant Garamond is distributed under the SIL Open Font License; see
+assets/Cormorant-OFL.txt.
